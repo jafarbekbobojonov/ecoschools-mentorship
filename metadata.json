@@ -1,0 +1,8 @@
+{
+  "name": "GreenNavoiy",
+  "description": "Ekologik ta’lim va monitoring platformasi — Navoiy viloyati maktablarida Eko-Maktablar faoliyatini boshqarish va monitoring qilish tizimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
